@@ -12,7 +12,7 @@
 - Branch Strategy
 - PR Convention
 - Commit Convention
-- Backend Convention
+- [Backend Convention](https://github.com/Flre-fly/twogather-web-backend/wiki/Backend-Convention)
 
 ***
 
