@@ -7,7 +7,7 @@
 ## 3. Web Layered Architecture
 
 ## 4. Tech Stack
-###4.1 Language
+### 4.1 Language
 - Java 11
 
 ### 4.2 Framework
