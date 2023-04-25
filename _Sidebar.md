@@ -22,4 +22,4 @@
 ***
 
 **회의록**
-- [2023-04-24](https://github.com/Flre-fly/twogather-web-backend/wiki/2023-04-25)
+- [2023-04-25](https://github.com/Flre-fly/twogather-web-backend/wiki/2023-04-25)
