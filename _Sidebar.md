@@ -4,7 +4,7 @@
 ***
 
 **기획서**
-- Proposal
+- [Proposal](https://github.com/Flre-fly/twogather-web-backend/wiki/Proposal)
 
 ***
 
