@@ -2,7 +2,7 @@
 - 우리 코딩 스타일 머임
 
 ## 2. Test Code Covention
-- 유닛 테스트 이름 정하는 방법
+- WhenxxxThenxxx
 
 ## 3. Web Layered Architecture
 
