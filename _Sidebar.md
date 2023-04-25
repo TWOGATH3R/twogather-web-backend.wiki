@@ -5,7 +5,7 @@
 
 **기획서**
 - [Proposal](https://github.com/Flre-fly/twogather-web-backend/wiki/Proposal)
-
+- 기술스택
 ***
 
 **팀 규칙**
