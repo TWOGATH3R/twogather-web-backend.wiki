@@ -19,10 +19,10 @@
 - `issue`생성 후 develop 브랜치에서 issue에 대한 내용 개발 후 pull request 요청을 보내고 팀원에게 코드리뷰를 받는다
 ### 4. Test Code Covention
 - `When`xxx`Then`xxx
+- restdocs를 활용하여 api 문서를 작성할땐, mock을 활용하여 controller test를 진행하여 문서를 생성한다
 
-## 2. Web Layered Architecture
 
-## 3. Tech Stack
+## 2. Tech Stack
 ### 1. Language
 - Java 11
 
