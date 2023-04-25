@@ -3,18 +3,16 @@
 
 ***
 
-**기획서**
+**문서**
 - [Proposal](https://github.com/Flre-fly/twogather-web-backend/wiki/Proposal)
 - 기술스택
+- API SPEC
 ***
 
 **팀 규칙**
 - [Backend Convention](https://github.com/Flre-fly/twogather-web-backend/wiki/Backend-Convention)
 
 ***
-
-**기술 문서**
-- spring REST Docs
 
 ***
 
