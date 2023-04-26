@@ -34,6 +34,7 @@ footer
 
 
 ## 2. Tech Stack
+[기술 스택 선정 과정](https://github.com/Flre-fly/twogather-web-backend/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90-%EC%84%A4%EA%B3%84)
 ### 1. Language
 - Java 11
 
