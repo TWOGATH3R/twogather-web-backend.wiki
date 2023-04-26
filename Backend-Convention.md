@@ -31,7 +31,50 @@ footer
 ### 4. Test Code Covention
 - `When`xxx`Then`xxx
 - restdocs를 활용하여 api 문서를 작성할땐, mock을 활용하여 controller test를 진행하여 문서를 생성한다
+### 5. Exception Convention
 
+- 도메인별로 Exception class를 정의하고, enum을 사용하여 error code와 message를 작성한다.
+- domain별로 error를 구분하여 볼 수 있다
+- Exception의 구성이 단순해진다
+
+```java
+public class BusinessHourException extends RuntimeException{
+    public enum BusinessHourErrorCode {
+        NO_SUCH_BUSINESS_HOUR_BY_STORE_ID("해당 가게의 영업시간 정보가 없습니다"),
+        NO_SUCH_BUSINESS_HOUR_BY_BUSINESS_HOUR_ID("해당 영업시간 정보는 존재하지 않습니다"),
+        DUPLICATE_DAY_OF_WEEK("이미 해당 요일에 대한 영업 시간이 등록되어 있습니다"),
+        INVALID_TIME("시간정보가 유효하지 않습니다.");
+        private final String message;
+
+        BusinessHourErrorCode(String message) {
+            this.message = message;
+        }
+        public String getMessage(){ return message; }
+    }
+    private final BusinessHourErrorCode errorCode;
+
+    public BusinessHourException(BusinessHourErrorCode errorCode){
+        super(errorCode.getMessage());
+        this.errorCode = errorCode;
+    }
+    public BusinessHourErrorCode getErrorCode(){
+        return errorCode;
+    }
+}
+```
+
+### Dto Convention
+
+- 기본적으로 save, update시의 형식이 통일되어있기때문에 `xxx`Response, `xxx`Request 이런식으로 Dto의 이름을 정한다
+- 또한 Response의 경우 항상 상위클래스로 감싸서 data안에 객체를 넣어주는 다음과 같은 형태로 보낸다
+```java
+    @AllArgsConstructor
+    @NoArgsConstructor
+    @Getter
+    private static class Response {
+        private BusinessHourResponse data;
+    }
+```
 
 ## 2. Tech Stack
 [기술 스택 선정 과정](https://github.com/Flre-fly/twogather-web-backend/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90-%EC%84%A4%EA%B3%84)
