@@ -5,8 +5,8 @@
 
 **문서**
 - [Proposal](https://github.com/Flre-fly/twogather-web-backend/wiki/Proposal)
-- [기술스택](https://github.com/Flre-fly/twogather-web-backend/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90-%EC%84%A4%EA%B3%84)
-- API SPEC
+- [Architecture](https://github.com/Flre-fly/twogather-web-backend/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90-%EC%84%A4%EA%B3%84)
+- Api spec
 ***
 
 **팀 규칙**
