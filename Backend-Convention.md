@@ -38,7 +38,7 @@ footer
 - 버그 수정을 하더라도 topic에서 작업한 후 배포완료시점이 되면 main브랜치로 병합한다.
 
 ### 4. Test Code Covention
-- `When`xxx`Then`xxx
+- `Whenxxx`, `Thenxxx`
 - 상수의 경우 상수class에서 작업한 뒤, 해당 class를 import하는 방식으로 사용한다
 - test method명은 영어(카멜케이스)로 작성하되, displayName과 같은 경우 한글로 작성해도 된다
 - restdocs를 활용하여 api 문서를 작성할땐, mock을 활용하여 controller test를 진행하여 문서를 생성한다
