@@ -82,8 +82,7 @@ public class BusinessHourException extends RuntimeException{
 - error Handler를 도메인별로 정의하고, 해당 exception이 터지면 적절한 error code와 함께 error Response를 응답값으로 보낸다
 - error response와 일반 response를 구분한 이유는, 응답이 성공했을때와 실패했을때를 명확히 구분하기 위함
 
-### Dto Convention
-
+### 7. Dto Convention
 - (기본적으로 save, update시의 형식이 통일되어있기때문에) 다음과 같이 Dto의 이름을 정한다
 - `xxxResponse`, `xxxRequest`
 - 캐싱기능을 활용할지 미정이다. 캐싱기능을 활용할 경우 모든 객체에 timestamp를 넣어주는것이 캐싱기능의 확인에 도움이 되고, 추가정보를 제공함으로써 성능분석 등 여러 상황에서 활용할 수 있다.
