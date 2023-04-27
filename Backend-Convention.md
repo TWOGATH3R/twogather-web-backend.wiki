@@ -51,6 +51,7 @@ footer
     - 에러처리를 위한 표준화 된 방식을 제공하여 코드의 문제를 디버깅하는데 쉬워지고, 오류별로 class를 만드는 방식보다 기존오류를 수정하기도 쉬워진다
     - 협업이 쉬워진다. domain별로 error분류를 해놓았기때문에 더 직관적이다. 그렇기때문에 커뮤니케이션하기가 더 쉬워진다
     - 코드 가독성이 좋아졌다
+
 - 예시
 ```java
 public class BusinessHourException extends RuntimeException{
@@ -77,6 +78,9 @@ public class BusinessHourException extends RuntimeException{
     }
 }
 ```
+### 6. Error Convention
+- error Handler를 도메인별로 정의하고, 해당 exception이 터지면 적절한 error code와 함께 error Response를 응답값으로 보낸다
+- error response와 일반 response를 구분한 이유는, 응답이 성공했을때와 실패했을때를 명확히 구분하기 위함
 
 ### Dto Convention
 
