@@ -81,7 +81,7 @@ public class BusinessHourException extends RuntimeException{
 ### Dto Convention
 
 - (기본적으로 save, update시의 형식이 통일되어있기때문에) 다음과 같이 Dto의 이름을 정한다
-- xxx`Response`, xxx`Request`
+- `xxxResponse`, `xxxRequest`
 - 캐싱기능을 활용할지 미정이다. 캐싱기능을 활용할 경우 모든 객체에 timestamp를 넣어주는것이 캐싱기능의 확인에 도움이 되고, 추가정보를 제공함으로써 성능분석 등 여러 상황에서 활용할 수 있다.
 - 그렇기때문에 Response의 경우 항상 상위클래스로 감싸서 data안에 객체를 넣어주는 다음과 같은 형태로 보낸다
 - 항상 Response를 매 클래스에서 정의하기 번거롭기때문에 제네릭을 활용하여 Response객체를 정의하도록 한다
@@ -95,7 +95,7 @@ public class BusinessHourException extends RuntimeException{
 ```
 
 ## 2. Tech Stack
-[기술 스택 선정 과정](https://github.com/Flre-fly/twogather-web-backend/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90-%EC%84%A4%EA%B3%84)
+[Architecture](https://github.com/Flre-fly/twogather-web-backend/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90-%EC%84%A4%EA%B3%84)
 ### 1. Language
 - Java 11
 
@@ -108,5 +108,12 @@ public class BusinessHourException extends RuntimeException{
 - TBD
 
 ### 4. Logging
-- SLF4J
-- logback
+- logback(SLF4J)
+
+### 5. 쿼리 작성 라이브러리
+- Query DSL
+
+### 6. Test
+- Junit
+- Mock
+
