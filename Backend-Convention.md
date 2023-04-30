@@ -38,7 +38,19 @@ footer
 - 버그 수정을 하더라도 topic에서 작업한 후 배포완료시점이 되면 main브랜치로 병합한다.
 
 ### 4. Test Code Covention
-- `Whenxxx`, `Thenxxx`
+- Controller의 경우 mock을 활용한 docs 작성에 초점을 둔 단위테스트 진행
+- Service, Repository의 경우 단위테스트를 매번 진행한다. 당장은 코드가 단순하더라도 나중에 기능이 추가되고 복잡화 되면서 단위테스트의 중요성이 커질것임
+- test의 종류에는 단위/통합/인수 테스트가 있고, 서로는 서로를 대체할 수 없기에 모두를 작성해야한다. 즉, a라는 기능이 추가됐을때 다음과 같이 여섯가지에 대한 테스트를 모두 작성해야함
+    1. a기능의 controller단위테스트
+    2. a기능의 service단위테스트
+    3. a기능의 repository단위테스트
+    4. a기능의 controller <-> service통합테스트
+    5. a기능의 service <-> repository통합테스트
+    6. 인수테스트
+- 모든 기능에 대해 이 일을 수행하는것은 매우 번거롭기도하고, 그만큼의 중요성도 잘 모르겠다. 그래서 일단은 단순한 기능에 대해서는 단위테스트만을 수행하고, 복잡하고 중요하기에 테스트가 필요한 부분에 대해서 통합테스트와 인수테스트를 추가로 수행하려고한다
+
+- 테스트 메서드 명은 다음과 같이 통일한다
+    - `Whenxxx`, `Thenxxx` 
 - 상수의 경우 상수class에서 작업한 뒤, 해당 class를 import하는 방식으로 사용한다
 - test method명은 영어(카멜케이스)로 작성하되, displayName과 같은 경우 한글로 작성해도 된다
 - restdocs를 활용하여 api 문서를 작성할땐, mock을 활용하여 controller test를 진행하여 문서를 생성한다
