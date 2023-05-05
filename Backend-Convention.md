@@ -63,6 +63,11 @@ footer
     - 에러처리를 위한 표준화 된 방식을 제공하여 코드의 문제를 디버깅하는데 쉬워지고, 오류별로 class를 만드는 방식보다 기존오류를 수정하기도 쉬워진다
     - 협업이 쉬워진다. domain별로 error분류를 해놓았기때문에 더 직관적이다. 그렇기때문에 커뮤니케이션하기가 더 쉬워진다
     - 코드 가독성이 좋아졌다
+- clientException은 하나의 메서드에서 공통처리할것이기때문에 클라이언트 오류를 표현하는 ClientException을 만들고, 이 exception을 상속받는 식으로 구현한다
+그리고 exception에는 status를 두고 다음과 같이 생성자를 두개 정의한다
+status, errorcode를 받는 생성자 -> status, errorcode직접정의가능
+errorcode만 받는 생성자 -> status가 Bad_Request로 설정됨
+- 대부분의 error code가 bad request이고, 코드를 리팩토링하는과정에서 이전코드에 영향을 최소화하기위해 이 방법을 택하였다
 
 - 예시
 ```java
