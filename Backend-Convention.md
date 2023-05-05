@@ -108,6 +108,22 @@ public class BusinessHourException extends RuntimeException{
         private BusinessHourResponse data;
     }
 ```
+### 8. Issue Convention
+아래 형식으로 작성
+```
+* 개발type
+- [ ] 해야할 목록
+```
+---
+* feat
+- [x]  해당 api 요청은 어떠한 권한이 필요하지 않는다.
+- [x]  처음 온 사용자는 consumer과 storeOwner중에 선택하여 회원가입을 할 수 있다
+- [x]  storeOwner가 입력한 사업자 등록번호가 진짜인지 확인하는 과정이 필요하다
+* test
+- [ ] 회원이 들어왔을때 회원가입이 성공적으로 잘 되는지 test
+- [ ] 회원이 잘못된id/pw로 서버에 요청을 보냈을때 error message 를 제대로 잘 보내는지 test
+- [ ] 로그인 시 authentication이 제대로 권한정보를 가지고 있는지 test
+- [ ] 특정 자격이 없는 유저가 특정 자격을 필요로하는 곳에 요청보냈을때 거부 test
 
 ## 2. Tech Stack
 [Architecture](https://github.com/Flre-fly/twogather-web-backend/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90-%EC%84%A4%EA%B3%84)
