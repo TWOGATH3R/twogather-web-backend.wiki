@@ -71,29 +71,41 @@ footer
 
 - 예시
 ```java
-public class BusinessHourException extends RuntimeException{
-    public enum BusinessHourErrorCode {
-        NO_SUCH_BUSINESS_HOUR_BY_STORE_ID("해당 가게의 영업시간 정보가 없습니다"),
-        NO_SUCH_BUSINESS_HOUR_BY_BUSINESS_HOUR_ID("해당 영업시간 정보는 존재하지 않습니다"),
-        DUPLICATE_DAY_OF_WEEK("이미 해당 요일에 대한 영업 시간이 등록되어 있습니다"),
-        INVALID_TIME("시간정보가 유효하지 않습니다.");
+package com.twogather.twogatherwebbackend.exception;
+
+import org.springframework.http.HttpStatus;
+
+public class StoreException extends ClientException{
+
+    public enum StoreErrorCode {
+        DUPLICATE_NAME("이름이 중복됩니다"),
+        STORE_NOT_FOUND("해당하는 가게가 존재하지 않습니다");
+
         private final String message;
 
-        BusinessHourErrorCode(String message) {
+        StoreErrorCode(String message) {
             this.message = message;
         }
         public String getMessage(){ return message; }
     }
-    private final BusinessHourErrorCode errorCode;
-
-    public BusinessHourException(BusinessHourErrorCode errorCode){
+    private final HttpStatus status;
+    private final StoreErrorCode errorCode;
+    public StoreException(StoreErrorCode errorCode, HttpStatus status){
         super(errorCode.getMessage());
         this.errorCode = errorCode;
+        this.status = status;
     }
-    public BusinessHourErrorCode getErrorCode(){
+    public StoreException(StoreErrorCode errorCode){
+        super(errorCode.getMessage());
+        this.errorCode = errorCode;
+        this.status = HttpStatus.BAD_REQUEST;
+    }
+    public HttpStatus getStatus() {return status;}
+    public StoreErrorCode getErrorCode(){
         return errorCode;
     }
 }
+
 ```
 ### 6. Error Convention
 - error Handler를 도메인별로 정의하고, 해당 exception이 터지면 적절한 error code와 함께 error Response를 응답값으로 보낸다
