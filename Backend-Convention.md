@@ -34,8 +34,14 @@ footer
 - 브랜치 전략에는 `Github Flow`, `Git Flow` 가 있다.
 - `Git Flow`는 다소 복잡하다. 여러 브랜치를 나누는것이 좋을 수도있지만, 개발자의 실수를 유발하기도 한다.
 - 웹 애플리케이션은 보통 여러버전이 필요하기보단, 최신버전 하나가 필요하다. 때문에 `Git Flow`보다 단순한 `Github Flow`를 주로 사용한다
-- 새로운기능을 개발하는 topic 브랜치, 언제배포하든 상관이 없는 커밋만 남겨진 main브랜치로 이루어져있다. 
-- 버그 수정을 하더라도 topic에서 작업한 후 배포완료시점이 되면 main브랜치로 병합한다.
+- 새로운기능을 개발하는 develop 브랜치, 언제배포하든 상관이 없는 커밋만 남겨진 main브랜치로 이루어져있다. 
+- 모든 작업을 develop브랜치에서 issue를 파서 진행합니다. 그리고 작업이 완료되면 develop브랜치에 각각 merge하고 배포완료시점이 되면 main브랜치로 병합한다.
+- 사진으로 보면 아래와 같습니다
+![image](https://github.com/TWOGATH3R/twogather-web-backend/assets/66842566/483431e8-4245-4c25-ad6b-0d597ae67520)
+- 팀원 각각은 issue에 해당하는 브랜치를 develop브랜치에서 추가합니다. 
+- 그리고 각각은 자신의 작업을 마치면 develop 브랜치로 merge시킵니다
+- 그리고 배포 시점이 되면 main브랜치에 merge합니다
+
 
 ### 4. Test Code Covention
 - Controller의 경우 mock을 활용한 docs 작성에 초점을 둔 단위테스트 진행
@@ -131,16 +137,7 @@ public class StoreException extends ClientException{
 * 개발type
 - [ ] 해야할 목록
 ```
----
-* feat
-- [x]  해당 api 요청은 어떠한 권한이 필요하지 않는다.
-- [x]  처음 온 사용자는 consumer과 storeOwner중에 선택하여 회원가입을 할 수 있다
-- [x]  storeOwner가 입력한 사업자 등록번호가 진짜인지 확인하는 과정이 필요하다
-* test
-- [ ] 회원이 들어왔을때 회원가입이 성공적으로 잘 되는지 test
-- [ ] 회원이 잘못된id/pw로 서버에 요청을 보냈을때 error message 를 제대로 잘 보내는지 test
-- [ ] 로그인 시 authentication이 제대로 권한정보를 가지고 있는지 test
-- [ ] 특정 자격이 없는 유저가 특정 자격을 필요로하는 곳에 요청보냈을때 거부 test
+
 
 ## 2. Tech Stack
 [Architecture](https://github.com/Flre-fly/twogather-web-backend/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90-%EC%84%A4%EA%B3%84)
@@ -152,7 +149,7 @@ public class StoreException extends ClientException{
 - Spring Data JPA
 
 ### 3. Documentation
-- Spring REST Docs VS Swagger
+- Spring REST Docs
 - TBD
 
 ### 4. Logging
@@ -164,4 +161,4 @@ public class StoreException extends ClientException{
 ### 6. Test
 - Junit
 - Mock
-
+- REST Assured
