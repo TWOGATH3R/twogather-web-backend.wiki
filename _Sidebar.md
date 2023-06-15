@@ -1,6 +1,5 @@
 **Twogather-Backend**
 - [Home](https://github.com/Flre-fly/twogather-web-backend/wiki)
-- [서브모듈](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EC%84%9C%EB%B8%8C%EB%AA%A8%EB%93%88)
 ***
 
 **문서**
@@ -9,6 +8,7 @@
 - Api spec
 - [기능](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EA%B8%B0%EB%8A%A5)
 - [DB 설계](https://www.erdcloud.com/d/mNvRpSez4rT7GZBKh)
+- [서브모듈](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EC%84%9C%EB%B8%8C%EB%AA%A8%EB%93%88)
 ***
 
 **팀 규칙**
