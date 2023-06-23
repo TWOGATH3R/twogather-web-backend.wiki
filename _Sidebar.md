@@ -24,3 +24,4 @@
 **회의록**
 - [가게정보수정](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EA%B0%80%EA%B2%8C-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95)
 - [저장방식](https://github.com/TWOGATH3R/twogather-web-backend/wiki/save-vs-saveall)
+- [비밀번호찾기](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%B0%BE%EA%B8%B0-%EA%B8%B0%EB%8A%A5)
