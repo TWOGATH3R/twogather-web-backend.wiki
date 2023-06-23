@@ -22,5 +22,5 @@
 ***
 
 **회의록**
-- [가게정보수정](https://github.com/Flre-fly/twogather-web-backend/wiki/가게정보수정)
-- [저장방식](https://github.com/TWOGATH3R/twogather-web-backend/wiki/2023-05)
+- [가게정보수정](https://github.com/Flre-fly/twogather-web-backend/wiki/가게 정보 수정)
+- [저장방식](https://github.com/TWOGATH3R/twogather-web-backend/wiki/save-vs-saveall)
