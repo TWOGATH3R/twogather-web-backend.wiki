@@ -10,7 +10,8 @@
 implementation 'io.findify:s3mock_2.12:0.2.4'
 ```
 - (현 시점에서 가장 최신버전) 0.2.6버전에서는 서버가 종료되지 않는 문제가 발생하여서 0.2.4 버전을 사용하였습니다.
-### 2. EmbeddedS3Config를 test 디렉터리 하위에 추가해줍니다
+### 2. s3mock config파일 추가
+- EmbeddedS3Config를 test 디렉터리 하위에 추가해줍니다
 ```java
 @Slf4j
 @Profile({"test"})
@@ -56,7 +57,8 @@ public class EmbeddedS3Config {
     }
 }
 ```
-### 3. 사용중이지 않는 port를 찾아주는 ProcessUtil class도 Test 디렉터리 하위에 추가시켜줍니다
+### 3. util파일 추가
+- 사용중이지 않는 port를 찾아주는 ProcessUtil class도 Test 디렉터리 하위에 추가시켜줍니다
 ```java
 public final class ProcessUtils {
 
@@ -86,7 +88,7 @@ public final class ProcessUtils {
     }
 }
 ```
-### 4. 설정파일
+### 4. profile 설정
 - s3Config등의 다른 설정파일은 `@Profile("prod")`로 설정해주어 test환경에서는 사용되지 않게 설정해줍니다.
 ### 5. 디렉터리 생성
 - 마지막으로 디렉터리를 테스트 시작전에 생성해주면 올바르게 돌아가는것을 확인할 수 있습니다
