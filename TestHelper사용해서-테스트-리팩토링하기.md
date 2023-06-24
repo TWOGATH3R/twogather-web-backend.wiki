@@ -103,9 +103,9 @@ public class BusinessHourAcceptanceTest extends AcceptanceTest{
     @BeforeEach
     public void init(){
         super.setUp();
-        registerOwner();
-        registerStore();
-        approveStore();
+        registerOwner();//사업자를 등록합니다
+        registerStore();//가게를 등록합니다
+        approveStore();//가게를 관리자가 승인해줍니다
         url = "/api/stores/" + storeId + "/business-hours";
     }
 
