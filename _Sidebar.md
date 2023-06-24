@@ -12,7 +12,7 @@
 
 **개발**
 - [서브모듈](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EC%84%9C%EB%B8%8C%EB%AA%A8%EB%93%88)
-- [인수테스트에서 테스트 격리하기](https://github.com/TWOGATH3R/twogather-web-backend/wiki/2023-05-08)
+- [인수테스트에서 테스트 격리하기](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EC%9D%B8%EC%88%98%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%97%90%EC%84%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%A9%EB%A6%AC%ED%95%98%EA%B8%B0)
 - [TestHelper를 사용하여 테스트 리팩토링하기](https://github.com/TWOGATH3R/twogather-web-backend/wiki/TestHelper%EC%82%AC%EC%9A%A9%ED%95%B4%EC%84%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81%ED%95%98%EA%B8%B0)
 ***
 
