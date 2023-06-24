@@ -192,4 +192,4 @@ operation::member/verify-password/[snippets='http-request,path-parameters,reques
 - 인증을 거친 사용자만이 비밀번호를 변경할 수 있습니다
 operation::member/change-password/[snippets='http-request,path-parameters,request-fields,http-response']
 ```
-
+![image](https://github.com/TWOGATH3R/twogather-web-backend/assets/66842566/5ad844ba-21b2-4ead-b77a-65ffeeb20e84)
