@@ -3,13 +3,13 @@
 - Http -> Https로 변경할 필요가 있다
 
 ## 과정
-1. 무료로 https를 적용하는 `let's encrypt`을 사용하려고 한다 이를 사용하기 위해서는 ec2의 임시도메인주소가 아닌 따로 발급받은 도메인 주소가 필요하다
-2. ec2 인스턴스에 접속하여 nginx를 설치한다
+### 1. 무료로 https를 적용하는 `let's encrypt`을 사용하려고 한다 이를 사용하기 위해서는 ec2의 임시도메인주소가 아닌 따로 발급받은 도메인 주소가 필요하다
+### 2. ec2 인스턴스에 접속하여 nginx를 설치한다
 ```
 sudo apt update
 sudo apt install nginx
 ```
-3. 서버 블록 설정하기
+### 3. 서버 블록 설정하기
 ```
 sudo mkdir -p /var/www/{도메인이름}/html
 sudo chown -R $USER:$USER /var/www/{도메인이름}/html
@@ -45,13 +45,13 @@ sudo ln -s /etc/nginx/sites-available/{도메인이름} /etc/nginx/sites-enabled
 sudo nginx -t
 sudo service nginx restart
 ```
-4. Certbot 설치
+### 4. Certbot 설치
 - Let’s Encrypt를 사용하여 SSL 인증서를 얻기 위해서는 우분투 서버에 Certbot 클라이언트를 설치해야 합니다.
 ```
 sudo add-apt-repository ppa:certbot/certbot
 sudo apt install python-certbot-nginx
 ```
-5. SSL인증서가져오기
+### 5. SSL인증서가져오기
 ```
 sudo certbot --nginx -d {도메인이름}
 ```
