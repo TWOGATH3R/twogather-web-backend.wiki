@@ -1,5 +1,5 @@
 **Twogather-Backend**
-- [Home](https://github.com/Flre-fly/twogather-web-backend/wiki)
+- [Home](https://github.com/Flre-fly/twogather-web-backend/wiki/Home)
 ***
 
 **문서**
