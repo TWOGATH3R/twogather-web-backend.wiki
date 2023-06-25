@@ -4,13 +4,15 @@
 
 ## 과정
 ### 1. 도메인주소 발급
-- 무료로 https를 적용하는 `let's encrypt`을 사용하려고 한다 이를 사용하기 위해서는 ec2의 임시도메인주소가 아닌 따로 발급받은 도메인 주소가 필요합니다
-### 2. ec2 인스턴스에 접속하여 nginx를 설치합니다
+- 무료로 https를 적용하는 `let's encrypt`을 사용하려고 합니다
+- 이를 사용하기 위해서는 ec2의 임시도메인주소가 아닌 따로 발급받은 도메인 주소가 필요합니다
+### 2. nginx 설치
+- ec2 인스턴스에 접속하여 nginx를 설치합니다
 ```
 sudo apt update
 sudo apt install nginx
 ```
-### 3. 서버 블록 설정하기
+### 3. 서버 블록 설정
 ```
 sudo mkdir -p /var/www/{도메인이름}/html
 sudo chown -R $USER:$USER /var/www/{도메인이름}/html
