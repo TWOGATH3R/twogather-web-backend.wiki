@@ -2,7 +2,7 @@
 - [Home](https://github.com/Flre-fly/twogather-web-backend/wiki/Home)
 ***
 
-**문서**
+**기획**
 - [Proposal](https://github.com/Flre-fly/twogather-web-backend/wiki/Proposal)
 - [Architecture](https://github.com/Flre-fly/twogather-web-backend/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90-%EC%84%A4%EA%B3%84)
 - Api spec
