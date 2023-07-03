@@ -5,7 +5,7 @@
 **기획**
 - [Proposal](https://github.com/Flre-fly/twogather-web-backend/wiki/Proposal)
 - [Architecture](https://github.com/Flre-fly/twogather-web-backend/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90-%EC%84%A4%EA%B3%84)
-- Api spec
+- [Api spec]()
 - [기능](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EA%B8%B0%EB%8A%A5)
 - [DB 설계](https://www.erdcloud.com/d/mNvRpSez4rT7GZBKh)
 ***
