@@ -29,6 +29,40 @@ jacocoTestReport {
 ```
 ./gradlew jacocoTestReport
 ```
+3.(option) Lombok을 결과에서 제외하고 싶다면
+1. 루트 디렉터리 하휘에 lombok.config파일을 만듭니다
+2. 아래 코드를 집어넣습니다.
+```
+lombok.addLombokGeneratedAnnotation = true
+```
+4. (option) 특정 경로에 대해 제외하고 싶다면
+- 다음코드를 참고합니다
+```
+jacocoTestReport {
+        //Querydsl의 Qxxx 제외
+	def Qdomains = []
+
+	for (qPattern in '**/QA'..'**/QZ') {
+		Qdomains.add(qPattern + '*')
+	}
+
+	afterEvaluate {
+		classDirectories.setFrom(
+				files(classDirectories.files.collect {
+					fileTree(dir: it, excludes: [
+							"com/twogather/twogatherwebbackend/service/Email*", //특정 class제외
+							"com/twogather/twogatherwebbackend/exception/**",
+							"**/*Dto*",
+							"**/*Application*",
+							"**/*Config*"
+					] + Qdomains)
+				})
+		)
+	}
+
+}
+```
+
 ## 결과
 - 81%
 ![image](https://github.com/TWOGATH3R/twogather-web-backend/assets/66842566/2f24074a-565a-401f-b2d0-a680efb2674f)
