@@ -68,3 +68,4 @@ jacocoTestReport {
 ![image](https://github.com/TWOGATH3R/twogather-web-backend/assets/66842566/2f24074a-565a-401f-b2d0-a680efb2674f)
 - missed instructions: 실행되지 않은 개별 코드 줄
 - missed branches: 제어 흐름 문 내에서 테스트되지 않은 실행 경로를 나타냅니다. 
+- (커버리지 높일 계획중)
