@@ -23,6 +23,7 @@
 - [동시성 문제](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%AC%B8%EC%A0%9C)
 - [Ngrinder를 이용한 성능테스트](https://github.com/TWOGATH3R/twogather-web-backend/wiki/Ngrinder%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%84%B1%EB%8A%A5%ED%85%8C%EC%8A%A4%ED%8A%B8)
 - [Jacoco를 사용한 테스트 커버리지 확인](https://github.com/TWOGATH3R/twogather-web-backend/wiki/Jacoco-%EB%8F%84%EC%9E%85%ED%95%98%EC%97%AC-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BB%A4%EB%B2%84%EB%A6%AC%EC%A7%80-%EC%B8%A1%EC%A0%95)
+- [Exception class Refactoring](https://github.com/TWOGATH3R/twogather-web-backend/wiki/Exception-class-Refactoring) 
 ***
 
 **팀 규칙**
