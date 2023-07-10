@@ -56,7 +56,8 @@ $ run_agent.bat
 - ![image](https://github.com/TWOGATH3R/twogather-web-backend/assets/66842566/db40093d-18cd-49e6-95ef-abcf1ede2b82)
 7. 부하 테스트 작성 및 실행
 - nGrinder 홈화면에서 테스트하고자 하는 도메인과 스크립트 타입(Groovy)을 선택합니다
-
+- vuser: 동시에 접속하는 사용자 수 
+- vuser = agent x process x thread 
 - Agent: Agent수, Controller에 연결승인된 수만큼까지만 지정할 수 있다.
 - Vuser per agent: Agent당 가상 유저수, Process와 Thread로 구성한다.
 - Script: 테스트할 스크립트
