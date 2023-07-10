@@ -27,7 +27,7 @@
 - 사용자관점: 빠른 Response Time
 - 개발자관점: 서버가 원하는 만큼의 사용자를 감당 가능
 
-## nGrinder를 사용한 성능 테스트 과정(윈도우기준)
+## nGrinder를 사용한 성능 테스트 과정(윈도우, 자바8 기준)
 1. nGrinder war 파일 다운
 - [링크](https://github.com/naver/ngrinder/releases)
 2. 1번에서 다운받은 war 파일이 있는 위치에서 아래 명령어 실행
