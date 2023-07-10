@@ -27,3 +27,40 @@
 - 사용자관점: 빠른 Response Time
 - 개발자관점: 서버가 원하는 만큼의 사용자를 감당 가능
 
+## nGrinder를 사용한 성능 테스트 과정(윈도우기준)
+1. nGrinder war 파일 다운
+- [링크](https://github.com/naver/ngrinder/releases)
+2. 1번에서 다운받은 war 파일이 있는 위치에서 아래 명령어 실행
+- 버전은 자신의 버전에 맞게 바꿔줍니다
+- 8300포트로 admin web이 서비스됩니다
+```
+java -jar ngrinder-controller-3.5.3.war --port=8300
+```
+3. localhost:8300 주소로 들어갑니다
+- [localhost:8300](http://localhost:8300/)
+- 최초 접속 정보는 ID: admin, Password: admin입니다.
+4. 부하 스크립트 작성
+- nGrinder Admin Web > Script > "+Create" > Create a script 클릭합니다.
+5. 에이전트 다운로드 및 실행
+- nGrinder Admin Web > admin > Download Agent 클릭하여 에이전트 파일을 다운로드합니다.
+- 다운로드 후 해당 폴더에 가서 아래 명령어를 수행합니다
+- 버전은 자신의 버전으로 바꿉니다
+- 윈도우의 경우 bat파일을 실행시킵니다
+```
+$ tar -xvf ngrinder-agent-3.5.3-localhost.tar
+$ cd ngrinder-agent​
+$ run_agent.bat
+```
+6. agent 접속 확인
+- 정상적으로 agent가 controller에 접속이된다면 agent management에 다음과 같은 agent 접속을 확인
+- ![image](https://github.com/TWOGATH3R/twogather-web-backend/assets/66842566/db40093d-18cd-49e6-95ef-abcf1ede2b82)
+7. 부하 테스트 작성 및 실행
+- nGrinder 홈화면에서 테스트하고자 하는 도메인과 스크립트 타입(Groovy)을 선택합니다
+
+- Agent: Agent수, Controller에 연결승인된 수만큼까지만 지정할 수 있다.
+- Vuser per agent: Agent당 가상 유저수, Process와 Thread로 구성한다.
+- Script: 테스트할 스크립트
+- Target Host: 테스트 대상 호스트
+- Duration: 테스트할 시간
+- Run Count: 테스트 실행 횟수(각 Thread당으로 전체 실행 횟수는 Vuser per agent를 곱한 값이다)
+- Enable Ramp-Up: 트래픽을 서서히 증가하게하는 설정
