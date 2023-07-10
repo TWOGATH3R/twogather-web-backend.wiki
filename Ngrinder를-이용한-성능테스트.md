@@ -65,3 +65,15 @@ $ run_agent.bat
 - Duration: 테스트할 시간
 - Run Count: 테스트 실행 횟수(각 Thread당으로 전체 실행 횟수는 Vuser per agent를 곱한 값이다)
 - Enable Ramp-Up: 트래픽을 서서히 증가하게하는 설정
+## 부하테스트 과정
+- 가장 높은 부하와 함게 테스트를 돌려보았습니다.
+![image](https://github.com/TWOGATH3R/twogather-web-backend/assets/66842566/bde22cb6-fded-4373-97e8-ac6faebfb9f2)
+- too low TPS 라는 문구와 함께 테스트가 종료되었습니다.
+### 테스트 결과 분석
+- 서버 구성: t2.micro
+- CPU: vCPU 1개
+- 메모리: 1GB
+- EBS 전용 스토리지(로컬 SSD 스토리지 없음)
+- MTT(=Mean Test Time)는 테스트의 평균적인 1회 수행 시간을 의미합니다
+![image](https://github.com/TWOGATH3R/twogather-web-backend/assets/66842566/4733a274-058c-479a-9d44-c8b73de6cec9)
+- 실 서비스에서는 응답시간을 최소 1초 이하로 줄여야하는데 6-7초 정도가 걸리고 있습니다
