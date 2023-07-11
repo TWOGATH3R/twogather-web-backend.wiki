@@ -12,6 +12,19 @@
 TopN 가게 불러오기 API
 ```
 - 홈페이지에 처음 들어오면 TOP10가게에 대한 정보를 불러옵니다. 
-- 홈페이지의 경우 여러 end point중 높은 트래픽이 예상되며 가게를 불러올때 사용되는 쿼리를 살펴보면
-- 꽤 복잡하기때문에 응답시간도 꽤 걸릴것으로 예상이됩니다.
+- 홈페이지의 경우 여러 end point중 높은 트래픽이 예상되며 가게를 불러올때 사용되는 쿼리가 복잡하기 때문에 응답시간도 꽤 걸릴것으로 예상이됩니다.
 - 그래서 해당 API에 캐싱을 적용하기로 결정하였습니다
+## 기존 성능
+- 먼저 nGrinder를 사용하여 TopN 가게 불러오기 API에 대해 성능 테스트를 해봅니다. 
+![image](https://github.com/TWOGATH3R/twogather-web-backend/assets/66842566/02ff3662-bab3-4fd0-8207-2caa4a5bc05b)
+- 100명으로는 에러율도 적고 테스트 평균 수행시간초 1초이내로 괜찮습니다.
+- 200명으로 늘려서 테스트를 진행해보겠습니다.
+![image](https://github.com/TWOGATH3R/twogather-web-backend/assets/66842566/d72dd89d-0983-45e9-834b-a0b6e0003a68)
+- 에러율은 2만건 중에 1회정도로 적은 반편 수행시간은 1초를 넘어가고 있습니다.
+## 캐싱 도입
+- [캐싱도입기]()
+## 결과
+- Postman으로 TOPN개의 가게를 가져오는 기능을 테스트를 해보았다.
+- 캐싱 적용 후에 응답 시간이 57ms -> 5ms로 변화하였습니다.
+- ![image](https://github.com/TWOGATH3R/twogather-web-backend/assets/66842566/bed54843-2f5c-4083-b5e2-f95e5cbfd71d)
+- ![image](https://github.com/TWOGATH3R/twogather-web-backend/assets/66842566/95fc3b7c-7baf-456a-8da1-c83023f86eb8)
