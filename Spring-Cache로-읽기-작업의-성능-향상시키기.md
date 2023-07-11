@@ -22,7 +22,7 @@ TopN 가게 불러오기 API
 ![image](https://github.com/TWOGATH3R/twogather-web-backend/assets/66842566/d72dd89d-0983-45e9-834b-a0b6e0003a68)
 - 에러율은 2만건 중에 1회정도로 적은 반편 수행시간은 1초를 넘어가고 있습니다.
 ## 캐싱 도입
-- [캐싱도입기]()
+- [캐싱설정](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EC%BA%90%EC%8B%B1%EC%84%A4%EC%A0%95)
 ## 결과
 - Postman으로 TOPN개의 가게를 가져오는 기능을 테스트를 해보았습니다.
 - 캐싱 적용 후에 응답 시간이 57ms -> 5ms로 변화하였습니다.
