@@ -16,7 +16,7 @@
 - [TestHelper를 사용하여 테스트 리팩토링하기](https://github.com/TWOGATH3R/twogather-web-backend/wiki/TestHelper%EC%82%AC%EC%9A%A9%ED%95%B4%EC%84%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81%ED%95%98%EA%B8%B0)
 - [RestDocs 적용기](https://github.com/TWOGATH3R/twogather-web-backend/wiki/RestDocs-%EC%A0%81%EC%9A%A9%EA%B8%B0)
 - [Https 적용기](https://github.com/TWOGATH3R/twogather-web-backend/wiki/Https-%EC%A0%81%EC%9A%A9%EA%B8%B0)
-- [최적화](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EC%B5%9C%EC%A0%81%ED%99%94)
+- [쿼리 최적화](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EC%B5%9C%EC%A0%81%ED%99%94)
 - [S3Mock 적용기](https://github.com/TWOGATH3R/twogather-web-backend/wiki/S3Mock-%EC%A0%81%EC%9A%A9%EA%B8%B0)
 - [로그분석](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EB%A1%9C%EA%B7%B8-%EB%B6%84%EC%84%9D)
 - [RefreshToken 도입기](https://github.com/TWOGATH3R/twogather-web-backend/wiki/RefreshToken-%EB%8F%84%EC%9E%85%EA%B8%B0)
@@ -24,7 +24,7 @@
 - [Ngrinder를 이용한 성능테스트](https://github.com/TWOGATH3R/twogather-web-backend/wiki/Ngrinder%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%84%B1%EB%8A%A5%ED%85%8C%EC%8A%A4%ED%8A%B8)
 - [Jacoco를 사용한 테스트 커버리지 확인](https://github.com/TWOGATH3R/twogather-web-backend/wiki/Jacoco-%EB%8F%84%EC%9E%85%ED%95%98%EC%97%AC-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BB%A4%EB%B2%84%EB%A6%AC%EC%A7%80-%EC%B8%A1%EC%A0%95)
 - [Exception class Refactoring](https://github.com/TWOGATH3R/twogather-web-backend/wiki/Exception-class-Refactoring) 
-- [Spring-Cache로-성능-향상](https://github.com/TWOGATH3R/twogather-web-backend/wiki/Spring-Cache%EB%A1%9C-%EC%9D%BD%EA%B8%B0-%EC%9E%91%EC%97%85%EC%9D%98-%EC%84%B1%EB%8A%A5-%ED%96%A5%EC%83%81%EC%8B%9C%ED%82%A4%EA%B8%B0)
+- [Spring Cache로 성능 최적화](https://github.com/TWOGATH3R/twogather-web-backend/wiki/Spring-Cache%EB%A1%9C-%EC%9D%BD%EA%B8%B0-%EC%9E%91%EC%97%85%EC%9D%98-%EC%84%B1%EB%8A%A5-%ED%96%A5%EC%83%81%EC%8B%9C%ED%82%A4%EA%B8%B0)
 - [캐싱설정](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EC%BA%90%EC%8B%B1%EC%84%A4%EC%A0%95)
 ***
 
