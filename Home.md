@@ -13,7 +13,6 @@
 - 아이디나 비밀번호를 잃어버린 회원들은 자신의 정보를 찾을 수 있습니다
 
 # 프로젝트 기술스택
-## 백엔드
 ### CI / CD
 ![image](https://github.com/TWOGATH3R/twogather-web-backend/assets/66842566/d96d47be-3da6-48df-9b2b-4260815f4f16)
 ### Teck stack
@@ -24,12 +23,9 @@
 - 프로젝트 실행과 빌드를 위해선 /src/main/resources, /src/test/resources하위에 application.properties 파일이 존재해야합니다
 - 현재는 프로파일관리로 배포시엔 "prod"라는 설정을 활성화 시키거나 개발시엔 "dev"라는 설정을 활성화시키면서 개발을 하고 있습니다
 - 그렇기에 로컬에서 실행시키려면 application.properties파일내용안에(없다면 만들어야합니다) 프로젝트 내에 존재하는 다른 xxx.properties파일에서 작성된 요구하는 값에 대해 copy하여 빈 부분에 대해서 채워주셔야합니다
-## 프론트엔드
 # 문서
-## 백엔드
 - 백엔드 리파지토리 wiki에 문서를 정리해놨습니다
 - [wiki 들어가기](https://github.com/TWOGATH3R/twogather-web-backend/wiki)
-## 프론트엔드
 
 
 
