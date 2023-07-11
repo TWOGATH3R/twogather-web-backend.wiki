@@ -25,6 +25,7 @@
 - [Jacoco를 사용한 테스트 커버리지 확인](https://github.com/TWOGATH3R/twogather-web-backend/wiki/Jacoco-%EB%8F%84%EC%9E%85%ED%95%98%EC%97%AC-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BB%A4%EB%B2%84%EB%A6%AC%EC%A7%80-%EC%B8%A1%EC%A0%95)
 - [Exception class Refactoring](https://github.com/TWOGATH3R/twogather-web-backend/wiki/Exception-class-Refactoring) 
 - [Spring-Cache로-성능-향상](https://github.com/TWOGATH3R/twogather-web-backend/wiki/Spring-Cache%EB%A1%9C-%EC%9D%BD%EA%B8%B0-%EC%9E%91%EC%97%85%EC%9D%98-%EC%84%B1%EB%8A%A5-%ED%96%A5%EC%83%81%EC%8B%9C%ED%82%A4%EA%B8%B0)
+- [캐싱설정](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EC%BA%90%EC%8B%B1%EC%84%A4%EC%A0%95)
 ***
 
 **팀 규칙**
