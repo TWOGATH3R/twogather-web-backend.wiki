@@ -92,4 +92,4 @@ $ run_agent.bat
 1. [스프링 캐시 사용해서 읽기 성능 향상시키기](https://github.com/TWOGATH3R/twogather-web-backend/wiki/Spring-Cache%EB%A1%9C-%EC%9D%BD%EA%B8%B0-%EC%9E%91%EC%97%85%EC%9D%98-%EC%84%B1%EB%8A%A5-%ED%96%A5%EC%83%81%EC%8B%9C%ED%82%A4%EA%B8%B0)
 2. mysql replication
 3. 서버 여러대로 늘려서 로드밸런싱 ..
-4. 쿼리튜닝
+4. [쿼리튜닝](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EC%B5%9C%EC%A0%81%ED%99%94)
