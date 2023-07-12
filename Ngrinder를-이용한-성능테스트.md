@@ -86,6 +86,6 @@ $ run_agent.bat
 - 서버의 성능 자체를 향상시키기엔 aws 프리티어의 한도가 존재하지에 성능을 향상시킬 순 없었습니다.
 - 여러 계정을 사용하는 방식으로 서버를 늘릴 순 있다고 판단이 되어 다음 방법들을 적용해 볼 예정입니다.
 1. [스프링 캐시 사용해서 읽기 성능 향상시키기](https://github.com/TWOGATH3R/twogather-web-backend/wiki/Spring-Cache%EB%A1%9C-%EC%9D%BD%EA%B8%B0-%EC%9E%91%EC%97%85%EC%9D%98-%EC%84%B1%EB%8A%A5-%ED%96%A5%EC%83%81%EC%8B%9C%ED%82%A4%EA%B8%B0)
-2. mysql replication
+2. [mysql replication](https://github.com/TWOGATH3R/twogather-web-backend/wiki/Mysql-Replication)
 3. 서버 여러대로 늘려서 로드밸런싱 ..
 4. [쿼리튜닝](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EC%B5%9C%EC%A0%81%ED%99%94)
