@@ -1,3 +1,4 @@
+(진행중)
 # 배경
 - 이전 게시글([성능테스트](https://github.com/TWOGATH3R/twogather-web-backend/wiki/Ngrinder%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%84%B1%EB%8A%A5%ED%85%8C%EC%8A%A4%ED%8A%B8))을 참고해주세요
 - 특정 동시사용자 수에서 최선의 성능을(빠른응답시간, 적은 에러율) 내보기 위해 이것저것 바꿔가면서 성능을 최적화 해보려고합니다.
