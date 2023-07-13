@@ -1,5 +1,7 @@
 # 배경
 - [서버 성능 테스트](https://github.com/TWOGATH3R/twogather-web-backend/wiki/Ngrinder%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%84%B1%EB%8A%A5%ED%85%8C%EC%8A%A4%ED%8A%B8)
+![image](https://github.com/TWOGATH3R/twogather-web-backend/assets/66842566/5e367105-b2de-4974-82a7-808984b069a5)
+- 설명
 - 조회요청의 성능 향상을 위해 Mysql Replication을 진행해보려고 합니다.
 ## DB Replication
 - 두 개 이상의 Master/Slave DBMS을 이용하여 DB의 부하를 분산 시키는 기술 입니다
