@@ -68,7 +68,8 @@ $ run_agent.bat
 - 아직 실 사용자가 없는 저희 프로젝트에서는 <U>적정한 vuser값</U>을 찾기가 힘들었습니다.
 - 그래서 적정한 vuser값을 특정한 뒤, 로드밸런싱 등의 방법으로 <U>가지고 있는 자원에서 최대한의 성능</U>을 내보려고 하였습니다.
 - 트래픽이 많을것으로 예상되고 중요한 API중 하나인 <U>로그인 API</U>를 대상으로 성능테스트를 진행하였습니다.
-- ![Uploading image.png…]()
+- ![image](https://github.com/TWOGATH3R/twogather-web-backend/assets/66842566/7da06048-6e0c-47e1-b7a7-cc0610855c3f)
+
 
 | 단어 | 설명 |
 |-------------|-------------|
