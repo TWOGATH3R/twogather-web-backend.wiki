@@ -22,7 +22,7 @@
 
 
 **문제 해결**
-- [서버 응답 없는 현상 해결하기](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EC%84%B1%EB%8A%A5%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A4%91-%EC%84%9C%EB%B2%84-%EC%9D%91%EB%8B%B5-%EC%97%86%EB%8A%94-%ED%98%84%EC%83%81-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0)
+- [서버 응답 없는 현상 해결하기](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EC%84%9C%EB%B2%84-%EC%9D%91%EB%8B%B5-%EC%97%86%EB%8A%94-%ED%98%84%EC%83%81-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0)
 - [서브모듈](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EC%84%9C%EB%B8%8C%EB%AA%A8%EB%93%88)
 - [인수테스트에서 테스트 격리하기](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EC%9D%B8%EC%88%98%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%97%90%EC%84%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%A9%EB%A6%AC%ED%95%98%EA%B8%B0)
 - [S3Mock 적용기](https://github.com/TWOGATH3R/twogather-web-backend/wiki/S3Mock-%EC%A0%81%EC%9A%A9%EA%B8%B0)
