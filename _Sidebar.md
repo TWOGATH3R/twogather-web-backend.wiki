@@ -14,13 +14,13 @@
 - [Ngrinder를 이용한 성능테스트](https://github.com/TWOGATH3R/twogather-web-backend/wiki/Ngrinder%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%84%B1%EB%8A%A5%ED%85%8C%EC%8A%A4%ED%8A%B8)
 - [쿼리 최적화](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EC%B5%9C%EC%A0%81%ED%99%94)
 - [Spring Cache로 성능 최적화](https://github.com/TWOGATH3R/twogather-web-backend/wiki/Spring-Cache%EB%A1%9C-%EC%9D%BD%EA%B8%B0-%EC%9E%91%EC%97%85%EC%9D%98-%EC%84%B1%EB%8A%A5-%ED%96%A5%EC%83%81%EC%8B%9C%ED%82%A4%EA%B8%B0)
-- [캐싱설정](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EC%BA%90%EC%8B%B1%EC%84%A4%EC%A0%95)
 - [Mysql Replication](https://github.com/TWOGATH3R/twogather-web-backend/wiki/Mysql-Replication)
 - [Redis Cluster](https://github.com/TWOGATH3R/twogather-web-backend/wiki/Redis-Cluster)
 
 ***
 
 **기타 문서**
+- [캐싱설정](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EC%BA%90%EC%8B%B1%EC%84%A4%EC%A0%95)
 - [성능테스트 중 서버 응답 없는 현상 해결하기](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EC%84%B1%EB%8A%A5%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A4%91-%EC%84%9C%EB%B2%84-%EC%9D%91%EB%8B%B5-%EC%97%86%EB%8A%94-%ED%98%84%EC%83%81-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0)
 - [서브모듈](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EC%84%9C%EB%B8%8C%EB%AA%A8%EB%93%88)
 - [인수테스트에서 테스트 격리하기](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EC%9D%B8%EC%88%98%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%97%90%EC%84%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EA%B2%A9%EB%A6%AC%ED%95%98%EA%B8%B0)
