@@ -23,6 +23,7 @@
 
 
 **문제 해결**
+- [배포 시간 단축하기](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EB%B0%B0%ED%8F%AC-%EC%8B%9C%EA%B0%84-%EB%8B%A8%EC%B6%95%ED%95%98%EA%B8%B0)
 - [로드밸런싱](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EB%A1%9C%EB%93%9C%EB%B0%B8%EB%9F%B0%EC%8B%B1)
 - [서버 응답 없는 현상 해결하기](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EC%84%9C%EB%B2%84-%EC%9D%91%EB%8B%B5-%EC%97%86%EB%8A%94-%ED%98%84%EC%83%81-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0)
 - [서브모듈](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EC%84%9C%EB%B8%8C%EB%AA%A8%EB%93%88)
