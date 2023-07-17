@@ -12,6 +12,7 @@
 
 
 **성능 개선**
+- [N+1](https://github.com/TWOGATH3R/twogather-web-backend/wiki/N-1-%EB%AC%B8%EC%A0%9C)
 - [로드밸런싱](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EB%A1%9C%EB%93%9C%EB%B0%B8%EB%9F%B0%EC%8B%B1)
 - [Ngrinder를 이용한 성능테스트](https://github.com/TWOGATH3R/twogather-web-backend/wiki/Ngrinder%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%84%B1%EB%8A%A5%ED%85%8C%EC%8A%A4%ED%8A%B8)
 - [쿼리 최적화](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EC%B5%9C%EC%A0%81%ED%99%94)
