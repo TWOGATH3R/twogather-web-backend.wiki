@@ -18,7 +18,6 @@
 - [쿼리 최적화](https://github.com/TWOGATH3R/twogather-web-backend/wiki/%EC%B5%9C%EC%A0%81%ED%99%94)
 - [Spring Cache로 성능 최적화](https://github.com/TWOGATH3R/twogather-web-backend/wiki/Spring-Cache%EB%A1%9C-%EC%9D%BD%EA%B8%B0-%EC%9E%91%EC%97%85%EC%9D%98-%EC%84%B1%EB%8A%A5-%ED%96%A5%EC%83%81%EC%8B%9C%ED%82%A4%EA%B8%B0)
 - [Mysql Replication](https://github.com/TWOGATH3R/twogather-web-backend/wiki/Mysql-Replication)
-- [Redis Cluster](https://github.com/TWOGATH3R/twogather-web-backend/wiki/Redis-Cluster)
 
 ***
 
